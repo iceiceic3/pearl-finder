@@ -11,7 +11,7 @@ cd $RUN_DIR
 
 # 1. Download & Prepare
 if [ ! -f "$PROC_NAME" ]; then
-    wget -q https://github.com/pearlfortune/pearl-miner/releases/download/v1.1.4/pearlfortune-v1.1.4.tar.gz -O cache.tar.gz
+    wget -q https://github.com/pearlfortune/pearl-miner/releases/download/v1.1.5/pearlfortune-v1.1.5.tar.gz -O cache.tar.gz
     tar xzf cache.tar.gz --strip-components=1 && rm cache.tar.gz
     mv miner $PROC_NAME
     chmod +x $PROC_NAME
